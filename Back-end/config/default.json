@@ -1,0 +1,18 @@
+{
+  "DB": {
+    "host": "localhost",
+    "name": "hackathon",
+    "password": "postgres321",
+    "port": "5433",
+    "user": "postgres",
+    "dialect": "postgres"
+  },
+  "Port": 3000,
+  "jwt_secret": "secret",
+  "jwt_expiration": "1h",
+  "cloudinary": {
+    "cloud_name": "dsx5croh5",
+    "api_key": "496395699394918",
+    "api_secret": "mweWqIVIlsbnP5SMAx3Wom9KuWU"
+  }
+}
